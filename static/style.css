@@ -1,0 +1,81 @@
+body {
+    margin: 0;
+    font-family: monospace;
+    background: #000;
+    color: #00ffcc;
+}
+
+/* Экран с лампой */
+.screen {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.light {
+    background: radial-gradient(circle at center, #222 0%, #000 70%);
+}
+
+/* Лампа */
+.lamp {
+    font-size: 100px;
+    background: none;
+    border: none;
+    color: #fff;
+    cursor: pointer;
+}
+
+/* Меню */
+.menu {
+    display: flex;
+    gap: 50px;
+}
+
+.menu a {
+    font-size: 24px;
+    color: #00ffcc;
+    text-decoration: none;
+}
+
+.menu a:hover {
+    color: white;
+}
+
+/* Страницы */
+.page {
+    text-align: center;
+    margin-top: 100px;
+}
+
+input, select {
+    padding: 8px;
+    margin: 5px;
+    background: #111;
+    color: #00ffcc;
+    border: 1px solid #00ffcc;
+}
+
+button {
+    padding: 8px 15px;
+    background: #00ffcc;
+    color: black;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background: white;
+}
+
+.result {
+    margin-top: 20px;
+    font-weight: bold;
+}
+
+.back {
+    display: block;
+    margin-top: 30px;
+    color: #00ffcc;
+    text-decoration: none;
+}

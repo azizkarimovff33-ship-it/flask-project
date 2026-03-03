@@ -1,0 +1,19 @@
+{% extends "base.html" %}
+{% block title %}Главная{% endblock %}
+
+{% block content %}
+<div class="screen {% if light_on %}light{% endif %}">
+    {% if not light_on %}
+        <form method="post">
+            <button class="lamp">💡</button>
+        </form>
+    {% endif %}
+
+    {% if light_on %}
+        <div class="menu">
+            <a href="/bmi">ИМТ</a>
+            <a href="/convert">Конвертер</a>
+        </div>
+    {% endif %}
+</div>
+{% endblock %}
